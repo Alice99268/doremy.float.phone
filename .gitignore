@@ -28,3 +28,10 @@ tools/weixin-local-assistant/config.txt
 *.ts.net.crt
 *.ts.net.key
 /public/models/world-builder/
+
+# APK 签名密钥：绝不提交到仓库（本地保存目录、jks、base64 副本）
+keystore/
+*.jks
+*.keystore
+*.jks.base64
+
